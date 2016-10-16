@@ -7,6 +7,9 @@ SpriteKit front end and OSD. Compatible with all SpriteKit supported devices.
 MFi controller support - gamepad and extended gamepad.
 Compatible with iOS 10 and Xcode 8.
 
+Copy ROMs and Samples to the iTunes File Sharing folder.
+![MAME4apple file sharing](http://lesbird.com/iMame4All/screens/ScreenShotFileSharing2.png)
+
 ![MAME4apple screen shot](http://www.lesbird.com/iMame4All/screens/ScreenShot001.png)
 
 ![MAME4apple screen shot](http://www.lesbird.com/iMame4All/screens/ScreenShot002.png)
