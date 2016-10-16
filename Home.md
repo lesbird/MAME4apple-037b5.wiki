@@ -7,7 +7,8 @@ SpriteKit front end and OSD. Compatible with all SpriteKit supported devices.
 MFi controller support - gamepad and extended gamepad.
 Compatible with iOS 10 and Xcode 8.
 
-Copy ROMs and Samples to the iTunes File Sharing folder.
+Copy ROMs and Samples to the iTunes File Sharing folder. Drag the artwork, roms and samples folder from the MAME4all rom set to the File Sharing folder for MAME4apple using iTunes.
+
 ![MAME4apple file sharing](http://lesbird.com/iMame4All/screens/ScreenShotFileSharing2.png)
 
 ![MAME4apple screen shot](http://www.lesbird.com/iMame4All/screens/ScreenShot001.png)
