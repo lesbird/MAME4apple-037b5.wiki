@@ -2,7 +2,7 @@ Welcome to the MAME4apple-037b5 wiki!
 
 This is the MAME4apple Xcode Project.
 
-MAME for Apple devices. Built from the MAME 0.37B5 core. Compatible with MAME4all rom set.
+MAME for Apple devices. Built from the MAME 0.37b5 core. Compatible with MAME4all rom set.
 SpriteKit front end and OSD. Compatible with all SpriteKit supported devices.
 MFi controller support - gamepad and extended gamepad.
 Compatible with iOS 10 and Xcode 8.
