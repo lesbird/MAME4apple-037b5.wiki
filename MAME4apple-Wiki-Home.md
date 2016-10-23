@@ -7,6 +7,8 @@ SpriteKit front end and OSD. Compatible with all SpriteKit supported devices inc
 MFi controller support - gamepad and extended gamepad.
 Compatible with iOS 10 and Xcode 8.
 
+***
+
 iOS:
 Copy ROMs and Samples to the iTunes File Sharing folder. Drag the artwork, roms and samples folder from the MAME4all rom set to the File Sharing folder for MAME4apple using iTunes.
 
@@ -24,7 +26,12 @@ Copy ROMs, samples and artwork to the roms.bundle file included in the Xcode pro
 ![AppleTVBundle5](http://www.lesbird.com/iMame4All/screens/ScreenShotAppleTVBundle5.png)
 
 MAME4apple running on AppleTV 4th Generation using Steelseries Nimbus MFi controller.
-[MAME4apple on AppleTV](https://youtu.be/-fyWZ_4GsTc)
+[YouTube MAME4apple on AppleTV](https://youtu.be/-fyWZ_4GsTc)
+***
+
+Controller Layout:
+![MAME4apple Controller Layout](http://www.lesbird.com/iMame4All/screens/Controller.png)
+
 ***
 
 ![MAME4apple screen shot](http://www.lesbird.com/iMame4All/screens/ScreenShot001.png)
