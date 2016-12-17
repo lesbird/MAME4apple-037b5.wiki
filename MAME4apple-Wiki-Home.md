@@ -9,15 +9,15 @@ Compatible with iOS 10 and Xcode 8.
 
 ***
 
-iOS:
+**iOS:**
 Copy ROMs and Samples to the iTunes File Sharing folder. Drag the artwork, roms and samples folder from the MAME4all rom set to the File Sharing folder for MAME4apple using iTunes.
 
 ![MAME4apple file sharing](http://lesbird.com/iMame4All/screens/ScreenShotFileSharing2.png)
 
 ***
 
-tvOS:
-Copy ROMs, samples and artwork to the roms.bundle file included in the Xcode project. You can copy the entire MAME4all romset (over 2GB) here if you want. When installing to Apple TV from Xcode there is no 200mb limit. I copied the entire romset to the bundle and all the samples and artwork and it runs just fine on Apple TV.
+**tvOS:**
+Copy ROMs, samples and artwork to the roms.bundle file included in the Xcode project. You can copy the entire MAME4all romset (over 2GB) here if you want. When installing to Apple TV from Xcode there is no 200mb limit. You can copy the entire romset to the bundle and all the samples and artwork and it runs just fine on Apple TV.
 
 ![AppleTVBundle1](http://www.lesbird.com/iMame4All/screens/ScreenShotAppleTVBundle.png)
 ![AppleTVBundle2](http://www.lesbird.com/iMame4All/screens/ScreenShotAppleTVBundle2.png)
