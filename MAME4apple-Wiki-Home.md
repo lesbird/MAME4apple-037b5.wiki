@@ -1,3 +1,21 @@
+Greetings All! I've recently discovered a new MAME project for iOS devices that I recommend everyone start using instead of my MAME4apple project. It is located here:
+
+https://github.com/yoshisuga/MAME4iOS
+
+Reasons to start using it:
+1. It uses a more recent version of MAME - 0.139
+2. It has a better frontend UI
+3. It is regularly updated
+4. It supports all Apple devices including the new iPads and AppleTV
+5. It supports all controller types including MFi and iCade
+6. Audio seems to work way better than my MAME4apple project
+7. Rendering works way better than my MAME4apple project
+8. It works with the latest version of Xcode v10.2.1 (as of today - May 1, 2019)
+
+The project is an update to date version of MAME4iOS by David Valdeita (Seleuco).
+
+-----
+
 Welcome to the MAME4apple-037b5 wiki!
 
 This is the MAME4apple Xcode Project.
